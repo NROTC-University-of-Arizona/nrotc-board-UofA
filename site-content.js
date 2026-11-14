@@ -2,7 +2,7 @@
 // Keep previous weeks here so readers can select older PDFs.
 window.SITE_CONTENT = {
   // Update this timestamp when published website content changes, never on each visit.
-  lastUpdatedAt: '2026-11-06T12:40:59-07:00',
+  lastUpdatedAt: '2026-11-14T10:50:52-07:00',
   // Updates use { title, body, postedAt, expiresAt } with explicit timezone offsets.
   urgentUpdates: [],
   // Use only owner-supplied forms and requirements. A reference can replace a form URL.
@@ -17,6 +17,12 @@ window.SITE_CONTENT = {
   // Feedback is collected through the linked Google Form.
   feedbackFormUrl: 'https://docs.google.com/forms/d/e/1FAIpQLScSVx4asIgXIUOtr2Dn0xjIAz7ViJmSeSv6hYk-5E_SsQ2rAA/viewform?usp=publish-editor', 
   weeks: [
+    {
+      id: '2026-11-15',
+      label: 'POW 13 · November 15–21, 2026',
+      powUrl: 'documents/pow-2026-11-15.pdf',
+      bulletinUrl: 'https://docs.google.com/document/d/1AiHiwlf3jOCOGjx7nE92hWKIOsCIBxa97rZZ1was68g/edit?usp=sharing'
+    },
     {
       id: '2026-11-08',
       label: 'POW 12 · November 8–14, 2026',
@@ -51,7 +57,7 @@ window.SITE_CONTENT = {
   // Example week: { id: '2026-10-19', label: 'October 19–25, 2026',
   //   powUrl: 'documents/pow-2026-10-19.pdf', bulletinUrl: 'documents/bulletin-2026-10-19.pdf' }
   // Use the ID of the week to display first; an empty value selects the newest entry.
-  featuredWeekId: '2026-11-08',
+  featuredWeekId: '2026-11-15',
   clubs: [
   {
     "id": "semper-fi",
