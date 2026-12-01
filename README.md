@@ -163,7 +163,7 @@ NDT preview URLs are configured alongside each original document link using `pre
 
 The matrix uses Google’s HTML table view (`gviz/tq?tqx=out:html` for the verified worksheet gid 1624471322). The regular preview returned an empty body during verification because its scripts failed. The table view retains the cell values in a simple read-only table; scripts are disabled in its iframe because the table is server-rendered. The original Google Sheet link is always available for the full viewer.
 
-The SOP page (`sop.html`) uses the same laptop/native and mobile/PDF.js viewers as the POW. Its PDF path lives in `community-content.js` under `sop.pdfUrl`, separate from weekly updates. The local source is `NROTCUAINST 1533.1 SOP.pdf`, copied unchanged to `documents/nrotcua-sop-1533-1.pdf` (58 pages). Appendix 3-A starts on PDF page 42. The evaluation deadline and reference are displayed only on the homepage forms board, configured by `rotcForms` in `site-content.js`. The SOP page contains the document viewer and its appendix guidance, without a duplicate forms board. No separate evaluation submission link is configured.
+The SOP page (`sop.html`) uses the same laptop/native and mobile/PDF.js viewers as the POW. Its PDF path lives in `community-content.js` under `sop.pdfUrl`, separate from weekly updates. The local source is `NROTCUAINST 1533.1 SOP.pdf`, copied unchanged to `documents/nrotcua-sop-1533-1.pdf` (58 pages). Appendix 3-A starts on PDF page 42. The SOP page keeps Appendix 3-A available for reference. Forms and deadlines shown on the homepage are managed separately in `rotcForms` in `site-content.js`.
 
 ## SOP appendix library
 

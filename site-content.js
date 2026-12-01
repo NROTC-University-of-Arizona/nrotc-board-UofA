@@ -2,18 +2,12 @@
 // Keep previous weeks here so readers can select older PDFs.
 window.SITE_CONTENT = {
   // Update this timestamp when published website content changes, never on each visit.
-  lastUpdatedAt: '2026-11-29T12:49:52-07:00',
+  lastUpdatedAt: '2026-11-30T20:40:57-07:00',
   // Updates use { title, body, postedAt, expiresAt } with explicit timezone offsets.
   urgentUpdates: [],
   // Use only owner-supplied forms and requirements. A reference can replace a form URL.
   // Optional dueAt values use Tucson's explicit offset, and display in military time.
-  rotcForms: [
-    {
-      label: 'MIDN Evaluations',
-      dueAt: '2026-11-06T16:00:00-07:00',
-      reference: 'See Appendix 3-A of the SOP.'
-    }
-  ],
+  rotcForms: [],
   // Feedback is collected through the linked Google Form.
   feedbackFormUrl: 'https://docs.google.com/forms/d/e/1FAIpQLScSVx4asIgXIUOtr2Dn0xjIAz7ViJmSeSv6hYk-5E_SsQ2rAA/viewform?usp=publish-editor', 
   weeks: [

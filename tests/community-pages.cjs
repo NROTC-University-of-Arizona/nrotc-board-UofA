@@ -87,14 +87,15 @@ const pages = ['index.html', 'clubs.html', 'ndt.html', 'marines.html', 'sep.html
 
       }
       if (file === 'index.html') {
-        assert.equal(await page.locator('#rotc-forms h3').textContent(), 'MIDN Evaluations');
-        assert.equal(await page.locator('#rotc-forms time').getAttribute('datetime'), '2026-11-06T16:00:00-07:00');
-        assert.equal(await page.locator('#rotc-forms time').textContent(), 'Nov 6, 2026 · 1600');
-        assert.equal(await page.locator('#rotc-forms .form-reference').textContent(), 'See Appendix 3-A of the SOP.');
-        assert.equal(await page.locator('#rotc-forms a').count(), 0, 'Evaluation uses an appendix reference without an invented form link');
+        assert.equal(await page.getByText('MIDN Evaluations', { exact: true }).count(), 0);
+        assert.equal(await page.locator('#rotc-forms time').count(), 0);
+        assert.equal(await page.locator('#rotc-forms').textContent(), 'No ROTC forms posted yet.');
       }
       if (file === 'sop.html') {
         assert.equal(await page.locator('#rotc-forms').count(), 0);
+        assert.equal(await page.locator('.document-help').filter({ hasText: 'MIDN Evaluations' }).count(), 0);
+        assert.equal(await page.locator('#appendix-3-a').count(), 1);
+        assert.equal(await page.locator('#appendix-3-a a[download]').getAttribute('href'), 'documents/sop-appendices/appendix-3-a-midn-evaluation-form.pdf');
         assert.equal(await navigation.getByRole('link', { name: 'SOP', exact: true }).getAttribute('aria-current'), 'page');
         const originalSop = page.getByRole('link', { name: 'Open SOP PDF' });
         assert.equal(await originalSop.getAttribute('href'), base + 'documents/nrotcua-sop-1533-1.pdf');
@@ -201,7 +202,7 @@ const pages = ['index.html', 'clubs.html', 'ndt.html', 'marines.html', 'sep.html
       assert.equal(await page.evaluate(() => sessionStorage.getItem('nrotc-board-session')), null);
       await page.evaluate(() => sessionStorage.setItem('nrotc-board-session', 'fall-2026-v1'));
     }
-    console.log(`PASS ${width}px: six pages, SOP deadline, menus, NDT viewer content and scrolling, logout, links, archived PDFs, clubs, no overflow`);
+    console.log(`PASS ${width}px: six pages, forms board and SOP appendix, menus, NDT viewer content and scrolling, logout, links, archived PDFs, clubs, no overflow`);
     await context.close();
   }
 
